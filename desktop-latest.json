@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "version": "1.1.0",
+  "notes": "New interactive dashboard with animated charts, calendar, review filters and in-app updates.",
+  "platforms": {
+    "mac-arm64": {
+      "url": "https://github.com/prvenx/trade-circle-updates/releases/download/desktop-v1.1.0/Trade-Circle-Mac-AppleSilicon-1.1.0.dmg",
+      "size": 44055577,
+      "sha256": "2ac4e23159853715bf272a866ef03c623a4328beb1bda2778e87536b964c6672"
+    },
+    "windows-x64": {
+      "url": "https://github.com/prvenx/trade-circle-updates/releases/download/desktop-v1.1.0/Trade-Circle-Windows-x64-1.1.0.zip",
+      "size": 59983176,
+      "sha256": "eea74f7e0ca31d3cb869c984736ffc491eb0250394f8d20b51abc6be7c590348"
+    }
+  }
+}
