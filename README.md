@@ -1,23 +1,33 @@
-# Trade Circle releases
+# Trade Circle
 
-Native local trading journal for Android 12 and newer.
+A private journal for recording trade setups, before and after charts, outcomes, and lessons. Trade Circle works offline and stores entries on your device.
 
-[Download the latest APK](https://github.com/prvenx/trade-circle-updates/releases/latest).
+[Android 12+ APK](https://github.com/prvenx/trade-circle-updates/releases/download/v3.3.1/Trade-Circle-Android12-3.3.1.apk) · [Mac DMG for Apple Silicon](https://github.com/prvenx/trade-circle-updates/releases/download/desktop-v1.1.0/Trade-Circle-Mac-AppleSilicon-1.1.0.dmg) · [Windows x64 ZIP](https://github.com/prvenx/trade-circle-updates/releases/download/desktop-v1.1.0/Trade-Circle-Windows-x64-1.1.0.zip)
 
-Install over the existing app without uninstalling. Export an encrypted backup before upgrading. Version 3.1.1 and newer include the update feed: Settings → App updates → Check for updates.
+![Trade Circle dashboard with sample entries](https://github.com/prvenx/trade-circle-updates/releases/download/desktop-v1.1.0/Trade-Circle-Desktop-Preview.png)
 
-## Version 3.2.0: local storage and transfer
+[Watch the 9-second dashboard preview](https://github.com/prvenx/trade-circle-updates/releases/download/desktop-v1.1.0/Trade-Circle-Dashboard-Preview.mp4) · [Android preview](https://github.com/prvenx/trade-circle-updates/releases/download/v3.3.1/Trade-Circle-Android-Preview.png)
 
-Supabase, online accounts and friend-count sharing have been removed. Journal data and charts stay on your phone. Settings → Save backup to Drive or device creates one encrypted file containing all trades and charts. Choose Google Drive in Android's file picker, or save locally. The Drive app handles its own account sign-in. Settings → Share backup to another phone provides an encrypted file through Android sharing. On the new phone choose Restore and enter the same backup password.
+## Review a trade
 
-Backup is manual, not automatic cloud sync. There is no app backup subscription; your Drive quota and network charges apply. Confirm Drive upload and successful restoration before deleting your old phone's data. Physical-device Drive/sharing tests are pending.
+Use **Log a trade** to record as much as you know. All fields are optional. Choose 7D, 30D or 90D on the dashboard to review your results. The line counts take profits minus stop losses across the period. It does not represent money. The win rate excludes open and break-even trades. **Missing notes** finds trades without a reason. Select a calendar date to see its entries.
 
-This repository hosts public app releases only. It never stores private journal files or signing keys.
+Choose a light or dark theme from Settings. **Reduce motion** turns off page and chart animations.
 
-## Desktop 1.0.0
+## Install and update
 
-[Download Mac (Apple Silicon) and Windows (x64)](https://github.com/prvenx/trade-circle-updates/releases/tag/desktop-v1.0.0).
+Export an encrypted backup before upgrading. Keep your data folder and install over the previous version.
 
-Dedicated offline desktop app with bundled runtime, journal, charts, analytics, CSV and encrypted backup compatible with Android. Mac: open the DMG and drag the app to Applications. Windows: extract the entire ZIP and run Trade Circle.exe. Desktop updates are manual downloads.
+- **Android 3.3.1** runs on Android 12 or later. From version 3.1.1 onward, open Settings → App updates → Check for updates. Android asks you to confirm installation. Do not uninstall your existing app.
+- **Mac 1.1.0** runs on Apple Silicon. Drag Trade Circle from the DMG into a writable Applications folder, eject the image and open the installed copy.
+- **Windows 1.1.0** is a portable x64 application. Extract the entire ZIP into a writable folder. Open Trade Circle.exe alongside its app and runtime folders.
 
-Mac UI and 36 core checks passed. Windows package was cross-built and checked but has not been run on Windows. Mac is not notarized/Developer ID signed; Windows is not publisher-signed. See the release's readiness report and installation instructions. Android's latest-release update feed remains unchanged.
+Desktop 1.0.0 users need to install 1.1.0 manually once. From 1.1.0, use **Settings → Check for desktop updates → Download → Restart and install**. Trade Circle verifies the package, keeps a recovery copy and reopens the app. [Desktop installation guide and test results](https://github.com/prvenx/trade-circle-updates/releases/tag/desktop-v1.1.0)
+
+The Mac app has an ad-hoc signature and has not been notarized. The Windows package has no publisher signature and has been checked on Mac only. An operating system warning may appear.
+
+## Move your journal
+
+Use Settings to save an encrypted .tcbackup containing your trades, notes, tags and charts. Choose Google Drive in Android’s file picker or use a synced folder on desktop. After the transfer completes, choose Restore on the new device and enter the same password. Keep the original journal until you confirm your images and trades have transferred. Lost backup passwords cannot be recovered.
+
+Backups are manual. There is no subscription for backups, and your storage provider’s quota applies. The app uses no Supabase database or friend accounts. Only update checks and downloads contact the release host. This repository hosts release files and update information. It does not store private journal entries or signing keys.
